@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مغسلة سفن ايلفن | Seven 11 Carwash</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #5c675b;
+            --btn-color: #add633;
+            --text-color: #ffffff;
+            --btn-text-color: #000000;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .description {
+            font-size: 16px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .phone {
+            font-size: 18px;
+            margin-bottom: 30px;
+            display: block;
+            text-decoration: none;
+            color: var(--text-color);
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .link-card {
+            background-color: var(--btn-color);
+            color: var(--btn-text-color);
+            padding: 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: transform 0.2s, opacity 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+        }
+
+        .link-card:hover {
+            transform: scale(1.02);
+            opacity: 0.9;
+        }
+
+        .link-card img.icon {
+            width: 24px;
+            height: 24px;
+            position: absolute;
+            right: 20px;
+            border-radius: 4px;
+        }
+
+        .chevron {
+            position: absolute;
+            left: 20px;
+            font-size: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .link-card.expanded .chevron {
+            transform: rotate(180deg);
+        }
+
+        .section-title {
+            margin: 20px 0 10px;
+            font-size: 14px;
+            opacity: 0.8;
+            text-align: center;
+        }
+
+        /* Image Display Section */
+        .image-display {
+            display: none;
+            background: #fff;
+            padding: 20px;
+            border-radius: 20px;
+            margin-top: -5px;
+            margin-bottom: 15px;
+            animation: fadeIn 0.3s ease;
+            text-align: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .drive-link {
+            display: block;
+            margin-bottom: 15px;
+            color: #0000ee;
+            text-decoration: underline;
+            word-break: break-all;
+            font-size: 14px;
+        }
+
+        .image-display img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            color: var(--text-color);
+            font-size: 24px;
+            transition: opacity 0.2s;
+        }
+
+        .social-icons a:hover {
+            opacity: 0.7;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 12px;
+            opacity: 0.6;
+        }
+
+        .footer a {
+            color: var(--text-color);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <img src="https://cdn.bio.link/uploads/profile_pictures/2025-07-04/shZPOelduf6Xtqmv7Ks0XSTvahRn2CUl.png" alt="Seven 11 Logo" class="profile-img">
+        
+        <h1>🫧 ⑦¹¹ مغسلة سفن ايلفن 🫧</h1>
+        <h2>Seven ¹¹ Carwash 🚙 📍 🇸🇦</h2>
+        
+        <p class="description">غسيل عادي، خاص، تفصيلي، بستم، تلميع وأكثر</p>
+         <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="tel:+966531366332"><i class="fas fa-phone"></i></a>
+            <a href="https://wa.me/+966531366332" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com/@car7eleven" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.snapchat.com/add/car7eleven" target="_blank"><i class="fab fa-snapchat"></i></a>
+        </div>
+
+        <a href="tel:0531366332" class="phone"></a>
+
+        <!-- Links Section -->
+        <div class="links-container">
+            
+            <div class="link-card" id="priceCard" onclick="toggleDisplay('priceImg', 'priceCard')">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/CD2XqSEDWQNSy5Zvmy_docs.webp" class="icon" alt="">
+                : قائمة الخدمات والأسعار :
+                <span class="chevron">▼</span>
+            </div>
+            <div id="priceImg" class="image-display">
+                <a href="https://drive.google.com/file/d/1CAMVLcfBBiV-pDPSo0WBx0BqCerqnIO1/view?usp=drive_link" target="_blank" class="drive-link">https://drive.google.com/file/d/1CAMVLcfBBiV-pDPSo0WBx0BqCerqnIO1/view?usp=drive_link</a>
+                <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663301511924/RSNUiVzNPWwGUFAc.jpeg" alt="قائمة الأسعار">
+            </div>
+
+            <a href="https://loyapro.com/c/MzA5MA==" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/shNG4o1f7Mc71EwMstr.gif" class="icon" alt="">
+                برنامج ولاء سفن ايلفن
+            </a>
+
+            <div class="section-title">: فروعنا :</div>
+
+            <a href="https://maps.app.goo.gl/BLW8i5Sn1QzimAAz5" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-08/9g31TqntVVNlVEjugiphy_3.webp" class="icon" alt="">
+                الفرع الأول: حي طويق
+            </a>
+
+            <a href="https://maps.app.goo.gl/nHD1x11xA5c9hqE58" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-08/xMdouuiZkZHFriuNgiphy_3.webp" class="icon" alt="">
+                الفرع الثاني: حي الشفا
+            </a>
+
+            <a href="https://maps.app.goo.gl/DJdHhbyVbVkGCPd6A" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-08/9g31TqntVVNlVEjugiphy_3.webp" class="icon" alt="">
+                الفرع الثالث: حي السويدي
+            </a>
+
+            <div class="section-title">: وسائل التواصل الإجتماعي :</div>
+
+            <a href="https://www.snapchat.com/add/car7eleven" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/LNYuv5oFhECyRLQmSc_7.webp" class="icon" alt="">
+                سناب شات
+            </a>
+
+            <div class="link-card" id="snapCard" onclick="toggleDisplay('snapImg', 'snapCard')">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/VDA4u1R2IsHMBDQMSc_6.webp" class="icon" alt="">
+                كود سناب شات
+                <span class="chevron">▼</span>
+            </div>
+            <div id="snapImg" class="image-display">
+                <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663301511924/faTPVizWRiRkQTlH.jpeg" alt="كود سناب شات الجديد">
+            </div>
+
+            <a href="https://www.tiktok.com/@car7eleven" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/MchmNYSUHpdwf603Tk_3.gif" class="icon" alt="">
+                تيك توك
+            </a>
+
+            <a href="https://api.whatsapp.com/send/?phone=966531366332" target="_blank" class="link-card">
+                <img src="https://cdn.bio.link/uploads/thumbnails/2025-07-04/Db1CSJZnsuj68o5vWh_6.gif" class="icon" alt="">
+                الواتساب
+            </a>
+        </div>
+
+       
+     
+    <script>
+        function toggleDisplay(id, cardId) {
+            const el = document.getElementById(id);
+            const card = document.getElementById(cardId);
+            if (el.style.display === "block") {
+                el.style.display = "none";
+                card.classList.remove('expanded');
+            } else {
+                el.style.display = "block";
+                card.classList.add('expanded');
+            }
+        }
+    </script>
+
+</body>
+</html>
